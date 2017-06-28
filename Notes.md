@@ -1,3 +1,10 @@
+
+### Score Function
+Maps raw input to class scores, for e.g. y = f(x)
+
+### Loss Function
+Quantifies difference between predicted class scores and ground truth labels, for e.g. 0.5*(t-y)^2
+
 ## Types of Activation Functions
 * Perceptron  
   Accepts binary input and outputs binary digit. 
